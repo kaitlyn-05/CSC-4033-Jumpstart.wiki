@@ -35,8 +35,8 @@ The Web App name has to be globally unique. Verified the selected pricing tier b
 3. Confirm the resource status and locate the assigned "Default domain."
 4. Record the configuration and any issues.
 
-The default domain resembles:
+The default domain is:
 
 jumpstart-etgkghcvewhaeqf7.centralus-01.azurewebsites.net
 
-The assigned domain confirms that a URL exists; application functionality will not be verified until the application is deployed.
+This confirms that a URL exists, application functionality will not be verified until the application is deployed.
