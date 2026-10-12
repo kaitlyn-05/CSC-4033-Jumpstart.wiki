@@ -4,17 +4,17 @@ Set up Azure resources to prepare for hosting Jumpstart as a web application. Th
 ## Creating Azure Resources
 
 Sign into the Azure portal.
-Search for "Resource groups" and select "Create"
-Configure the resource group:
+1. Search for "Resource groups" and select "Create"
+2. Configure the resource group:
      * Subscription - Azure subscription 1
      * Resource group - Jumpstart
      * Region - Central US
-Select "Review + Create", then "Create."
+3. Select "Review + Create", then "Create."
 
 ## Configure Application Hosting
 
-Search for "App Services" and select "Create Web App."
-Configure the following settings:
+1. Search for "App Services" and select "Create Web App."
+2. Configure the following settings:
      * Subscription - Free tier
      * Resource group - Jumpstart
      * Web App name - Jumpstart
@@ -24,16 +24,16 @@ Configure the following settings:
      * Region - Central US
      * App Service plan - Jumpstart
      * Pricing tier - Free F1
-Keep the default networking settings and skip optional monitoring
-Select "Review + create", review the estimated cost, and select "Create."
+3. Keep the default networking settings and skip optional monitoring
+4. Select "Review + create", review the estimated cost, and select "Create."
 
 The Web App name has to be globally unique. Verified the selected pricing tier before deployment because other resources or usage may cause charges.
 
 ## Verify the Environment
-Open the Web App in the Azure portal.
-Confirm the resource group, Windows operating system, Node.js runtime, and pricing tier.
-Confirm the resource status and locate the assigned "Default domain."
-Record the configuration and any issues.
+1. Open the Web App in the Azure portal.
+2. Confirm the resource group, Windows operating system, Node.js runtime, and pricing tier.
+3. Confirm the resource status and locate the assigned "Default domain."
+4. Record the configuration and any issues.
 
 The default domain resembles:
 
