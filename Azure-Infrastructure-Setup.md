@@ -1,4 +1,4 @@
-## 1 - Work Completed and Current Azure Resources
+## 1. Work Completed and Current Azure Resources
 ### Work completed
 - Created an Azure resource group named `jumpstart`.
 - Created an Azure SQL Server.
@@ -33,7 +33,7 @@ The connection uses encrypted communication and does not trust an unverified ser
 
 ---
 
-## 2 – Backend and Azure SQL Integration
+## 2. Backend and Azure SQL Integration
 
 ### Work completed
 - Replaced the original PostgreSQL database connection with Azure SQL.
