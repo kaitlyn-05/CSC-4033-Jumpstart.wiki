@@ -53,8 +53,6 @@ The `dbo.projects` table currently contains the following columns:
 - `projects.owner_id` connects to `users.user_id`.
 - `projects.category_id` connects to `project_categories.category_id`.
 
-### Important database implementation detail
-The project goal is stored as a DECIMAL rather than an INT. This allows project goals to contain fractional hours.
 
 ---
 
