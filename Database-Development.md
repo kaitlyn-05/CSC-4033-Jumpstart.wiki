@@ -1,12 +1,5 @@
 ## Database Development
 
-### Initial database work
-- Initially started database development using PostgreSQL.
-- Created the `jumpstart` database in pgAdmin.
-- Began designing the relational database structure.
-- Identified the need for nine tables, including appropriate indexes, constraints, and relationships.
-- Began developing the database schema.
-
 ### Database technology change
 The database implementation was changed from PostgreSQL to Microsoft Azure SQL Database.
 
