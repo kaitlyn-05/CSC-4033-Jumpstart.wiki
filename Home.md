@@ -4,8 +4,8 @@ Jumpstart is a crowdsourced project board: people post project ideas, and other 
 
 ## Pages
 
-- [Auth and JWT](Auth-and-JWT.md): how login works, how to set up the token secret, and how to protect a route.
-- [API Reference](API-Reference.md): every endpoint, what it needs, and what it returns.
+- [Auth and JWT](Auth-and-JWT): how login works, how to set up the token secret, and how to protect a route.
+- [API Reference](API-Reference): every endpoint, what it needs, and what it returns.
 
 ## How the pieces fit on Azure
 
